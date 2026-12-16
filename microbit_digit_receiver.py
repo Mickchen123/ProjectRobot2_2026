@@ -1,5 +1,5 @@
 def on_data_received():
-    message = serial.read_string()
+    message = serial.read_until(serial.delimiters(Delimiters.NewLine))
 
     if message == "1":
         basic.show_number(1)
