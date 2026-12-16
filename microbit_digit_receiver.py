@@ -1,7 +1,6 @@
-def on_data_received():
-    message = serial.read_until(serial.delimiters(Delimiters.NewLine))
+message = serial.read_until(serial.delimiters(Delimiters.NewLine))
 
-    if message == "1":
+if message == "1":
         basic.show_number(1)
     elif message == "2":
         basic.show_number(2)
